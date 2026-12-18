@@ -218,13 +218,13 @@
       },
       "uSync.BackOffice": {
         "type": "Direct",
-        "requested": "[17.6.4, )",
-        "resolved": "17.6.4",
-        "contentHash": "ZgHUatQ9eGnSxJprx6HGhOCgcycMPWZdzRhkJqAuavjfYzrrF79B3tLP21MU3thME8nlDxiyfkoJthzbQZASPA==",
+        "requested": "[17.6.5, )",
+        "resolved": "17.6.5",
+        "contentHash": "lFPSkCjtFAlmok+FPGLZAkfxKggWSl573FrVlBuphHxg0Sg6axrzuVfHAVe2I334+DbUYWST0GHnMGumItQKHA==",
         "dependencies": {
-          "uSync.Community.Contrib": "17.6.4",
-          "uSync.Core": "17.6.4",
-          "uSync.FolderChecks": "17.6.4"
+          "uSync.Community.Contrib": "17.6.5",
+          "uSync.Core": "17.6.5",
+          "uSync.FolderChecks": "17.6.5"
         }
       },
       "Asp.Versioning.Abstractions": {
@@ -1878,16 +1878,16 @@
       },
       "uSync.Community.Contrib": {
         "type": "Transitive",
-        "resolved": "17.6.4",
-        "contentHash": "RKhRSKyw6vuq/RNonhGjB+jP6Ld5njE1L/tfyJgx4vMreQlH/y56swVP72XvJnk+s0OaWOdyv3wc4g6AprE8nQ==",
+        "resolved": "17.6.5",
+        "contentHash": "AxPJoVP5bjSCOQQeuBQk5yZE8zq4IK+4cNJ4Vkn/Wps6eFvnaxusgrC8NyHrGvts1lkfo8QIZgD7wMG+HYTSNg==",
         "dependencies": {
-          "uSync.Core": "17.6.4"
+          "uSync.Core": "17.6.5"
         }
       },
       "uSync.Core": {
         "type": "Transitive",
-        "resolved": "17.6.4",
-        "contentHash": "oelB7K6SaHjEB8C+PRNI27WPfNLm55EsFO63bnyNK+0ggypNrhhoEayt65NeennoE/CgCFghKQKxo9+KaOx5xg==",
+        "resolved": "17.6.5",
+        "contentHash": "2Ps/9v4SLUcXol3BcvN2GVYKzRa2LMKCDc6pKQRz01a7WNCVlk9gyfKuKudZT1FcjHl8F2hhjOYtTErqS1thaQ==",
         "dependencies": {
           "Umbraco.Cms.Api.Management": "17.3.0",
           "Umbraco.Cms.Web.Website": "17.3.0"
@@ -1895,8 +1895,8 @@
       },
       "uSync.FolderChecks": {
         "type": "Transitive",
-        "resolved": "17.6.4",
-        "contentHash": "2FDsZn1bCOdXEmaMfnb/n5GDMfxMQhbWG7US2fe+9YLPQECK2AGB9k/MQwOFrb6nc9aiQOuhbEt3fN7Hb/w1QQ=="
+        "resolved": "17.6.5",
+        "contentHash": "nq7B1b/iBnt3BAeAdNCz8deJi7uQ9Wv60xwG+c58N3fuj7rK+GBZsmhPTT/LeYaOu0laQ3FObpyBWr/zt0cEcg=="
       }
     }
   }
